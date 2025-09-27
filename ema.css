@@ -1,0 +1,96 @@
+header {
+  background-color: beige;
+
+  border: solid 5px gray;
+
+  border-radius: 20px;
+}
+strong {
+  color: gray;
+  background-color: skyblue;
+  border: solid 5px gray;
+  border-radius: 10px;
+  text-align: center;
+  display: block;
+}
+p {
+  color: white;
+  text-align: center;
+  border: solid 2px;
+  border-radius: 8px;
+  background-color:  lightgray;
+  
+}
+h2 {
+  background-color: black;
+  color: white;
+  text-align: center;
+  display: block;
+  
+}
+h4 {
+  background-color: black;
+  color: white;
+  border-radius: 20px;
+  border: solid 5px gray;
+}
+a {
+  background-color: white;
+  font-size: 20px;
+  border-radius: 10px;
+  padding: 10px;
+  display: block;
+  text-align: center;
+  margin: 10px;
+  color: slateblue;
+}
+.done {
+  background-color: gray;
+}
+
+div {
+  background-color: beige;
+
+  border: solid 5px gray;
+
+  border-radius: 20px;
+}
+
+
+select {
+  height: 30px;
+  widht: 50px;
+}
+.noir {
+  background-color: black;
+  color: white;
+}
+
+.gris {
+  background-color: gray;
+}
+
+button {
+  margin: 10%;
+  font-size: 50px;
+  border-radius: 50px;
+  text-align: center;
+  display: block;
+  
+}
+
+img{
+  width:100%;
+}
+
+h1{
+  text-align: center;
+  background-color: yellow;
+  font-size: 60px;
+  
+}
+head{
+  border-radius: 0 10px 0 10px ;
+}
+
+
